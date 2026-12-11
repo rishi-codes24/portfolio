@@ -18,7 +18,7 @@ const SKILLS = [
   { category: "Mobile", items: ["Flutter", "Dart"], icon: "◉" },
   { category: "Programming", items: ["Python", "Java", "C"], icon: "◇" },
   { category: "Exploring", items: ["Node.js", "NestJS", "Prisma", "PostgreSQL"], icon: "◎" },
-;
+];
 
 const PROJECTS = [
   {
@@ -32,7 +32,7 @@ const PROJECTS = [
     live: "https://portfolio-mu-ecru-xfio60hqwt.vercel.app",
     tag: "Featured",
   },
-;
+];
 
 const JOURNEY = [
   {
@@ -59,7 +59,7 @@ const JOURNEY = [
     icon: "→",
     accent: "#34d399",
   },
-;
+];
 
 // ─── ANIMATION VARIANTS ──────────────────────────────────────────────────────
 
