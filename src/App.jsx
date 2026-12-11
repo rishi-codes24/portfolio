@@ -32,6 +32,17 @@ const PROJECTS = [
     live: "https://rishi-codes24.github.io/portfolio/",
     tag: "Featured",
   },
+  {
+    id: 2,
+    title: "Local Business Site Kit",
+    desc: "A responsive food-business website demo with a filterable sample menu and WhatsApp order basket.",
+    tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    gradient: "from-emerald-500/25 via-cyan-500/10 to-transparent",
+    accent: "#34d399",
+    github: "https://github.com/rishi-codes24/local-business-site-kit",
+    live: "https://rishi-codes24.github.io/local-business-site-kit/",
+    tag: "Live demo",
+  },
 ];
 
 const JOURNEY = [
