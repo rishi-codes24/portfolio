@@ -29,7 +29,7 @@ const PROJECTS = [
     gradient: "from-violet-500/25 via-purple-500/10 to-transparent",
     accent: "#a78bfa",
     github: "https://github.com/rishi-codes24/portfolio",
-    live: "https://portfolio-mu-ecru-xfio60hqwt.vercel.app",
+    live: "https://rishi-codes24.github.io/portfolio/",
     tag: "Featured",
   },
 ];
@@ -301,7 +301,7 @@ function Navbar() {
               R
             </span>
             <span className="font-mono text-sm text-white/45 group-hover:text-white/75 transition-colors tracking-widest hidden sm:block">
-              rishi.dev
+              rishi-codes24
             </span>
           </button>
 
@@ -420,7 +420,7 @@ function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-400" />
           </span>
-          <span className="text-[11px] font-mono tracking-widest text-white/38 uppercase">1st Year · IITM · New Delhi</span>
+          <span className="text-[11px] font-mono tracking-widest text-white/38 uppercase">BCA Student · IITM · New Delhi</span>
         </motion.div>
 
         {/* Headline */}
@@ -456,8 +456,8 @@ function Hero() {
           className="text-lg md:text-xl text-white/36 max-w-lg leading-relaxed mb-12"
           style={{ fontFamily: "'DM Sans', sans-serif" }}
         >
-          First-year engineering student obsessed with frontend, UI/UX, and anything that looks like it{" "}
-          <em className="text-white/55 not-italic">shouldn't be possible in a browser.</em> Still learning. Always building.
+          BCA student exploring frontend, mobile apps, and practical software.{" "}
+          <em className="text-white/55 not-italic">I learn by building, improving, and sharing what I make.</em>
         </motion.p>
 
         {/* CTAs */}
@@ -509,10 +509,10 @@ function Hero() {
 
 function About() {
   const facts = [
-    { value: "1st", label: "Year of college" },
-    { value: "4+", label: "Projects shipped" },
+    { value: "BCA", label: "Program" },
+    { value: "Web + App", label: "Interests" },
     { value: "∞", label: "Things to learn" },
-    { value: "2am", label: "Typical build time" },
+    { value: "2025", label: "Started BCA" },
   ];
 
   return (
@@ -531,8 +531,8 @@ function About() {
               style={{ fontFamily: "'DM Sans', sans-serif" }}
             >
               <p>
-                Hey — I'm Rishi Kashyap, a first-year student at{" "}
-                <span className="text-white/70">IITM College of Engineering, New Delhi.</span> I study, I code, and I spend way too many hours making buttons feel just right.
+                Hey — I'm Rishi Kashyap, a BCA student at{" "}
+                <span className="text-white/70">IITM College of Engineering, New Delhi.</span> I enjoy turning ideas into interactive interfaces and useful apps.
               </p>
               <p>
                 I got into frontend development because I loved the idea of turning code into something{" "}
@@ -912,7 +912,7 @@ function Footer() {
   return (
     <footer className="border-t border-white/[0.05] px-6 md:px-12 lg:px-24 py-10 max-w-7xl mx-auto">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
-        <span className="text-xs font-mono text-white/18 tracking-widest uppercase">© 2025 Rishi Kashyap</span>
+        <span className="text-xs font-mono text-white/18 tracking-widest uppercase">© {new Date().getFullYear()} Rishi Kashyap</span>
         <div className="flex items-center gap-6">
           {socials.map((s) => (
             <a key={s.label} href={s.href} target={s.href.startsWith("http") ? "_blank" : undefined} className="text-xs text-white/26 hover:text-white/62 transition-colors font-mono tracking-wider">
