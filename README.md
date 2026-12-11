@@ -1,8 +1,22 @@
-# Rishi Kashyap — Portfolio
+# Rishi Kashyap — Developer Portfolio
 
-A personal portfolio built with React and Vite to present my frontend work, skills, and learning journey.
+A personal portfolio built with React and Vite to present my projects, skills, and learning journey as a BCA student.
 
-**Live site:** [portfolio-mu-ecru-xfio60hqwt.vercel.app](https://rishi-codes24.github.io/portfolio/)
+**Live site:** [rishi-codes24.github.io/portfolio](https://rishi-codes24.github.io/portfolio/)
+
+## Featured projects
+
+### Local Business Site Kit
+A responsive food-business website demo with a filterable sample menu and WhatsApp order basket. The business details and prices are sample content.
+
+- [Live demo](https://rishi-codes24.github.io/local-business-site-kit/)
+- [Source code](https://github.com/rishi-codes24/local-business-site-kit)
+
+### Personal Portfolio
+This portfolio site, built with React and Vite.
+
+- [Live site](https://rishi-codes24.github.io/portfolio/)
+- [Source code](https://github.com/rishi-codes24/portfolio)
 
 ## What it includes
 
@@ -52,5 +66,4 @@ index.html      # HTML document and metadata
 **Rishi Kashyap** — BCA student building web and app projects.
 
 - GitHub: [@rishi-codes24](https://github.com/rishi-codes24)
-- Portfolio: [Live site](https://rishi-codes24.github.io/portfolio/)
 - LinkedIn: [Rishi Kashyap](https://www.linkedin.com/in/rishi-kashyap-68617030a/)
