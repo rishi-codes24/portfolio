@@ -15,92 +15,51 @@ const NAV_LINKS = ["About", "Skills", "Projects", "Journey", "Contact"];
 
 const SKILLS = [
   { category: "Frontend", items: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"], icon: "◈" },
-  { category: "Tools & Workflow", items: ["Git", "GitHub", "Vite", "VS Code", "Framer Motion"], icon: "◉" },
-  { category: "Design", items: ["UI Design", "Figma (learning)", "Glassmorphism", "Motion Design", "Color Theory"], icon: "◇" },
-  { category: "Creative", items: ["Video Editing", "Content Creation", "Storytelling", "AI Tools", "Thumbnail Design"], icon: "◎" },
-];
+  { category: "Mobile", items: ["Flutter", "Dart"], icon: "◉" },
+  { category: "Programming", items: ["Python", "Java", "C"], icon: "◇" },
+  { category: "Exploring", items: ["Node.js", "NestJS", "Prisma", "PostgreSQL"], icon: "◎" },
+;
 
 const PROJECTS = [
   {
     id: 1,
-    title: "This Portfolio",
-    desc: "Designed and built from scratch — a futuristic, glassmorphic personal portfolio with Framer Motion animations, smooth scrolling, and a fully responsive layout. My most polished project yet.",
+    title: "Personal Portfolio",
+    desc: "A responsive portfolio built with React and Vite, styled with Tailwind CSS, and animated with Framer Motion.",
     tech: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
     gradient: "from-violet-500/25 via-purple-500/10 to-transparent",
     accent: "#a78bfa",
-    github: "https://github.com/rishi-codes24",
-    live: "#",
-    tag: "Live",
+    github: "https://github.com/rishi-codes24/portfolio",
+    live: "https://portfolio-mu-ecru-xfio60hqwt.vercel.app",
+    tag: "Featured",
   },
-  {
-    id: 2,
-    title: "Weather App",
-    desc: "A clean weather dashboard pulling live data from the OpenWeatherMap API. Features city search, animated weather icons, and a responsive dark UI built to feel native.",
-    tech: ["React", "REST API", "CSS", "JavaScript"],
-    gradient: "from-cyan-500/25 via-sky-500/10 to-transparent",
-    accent: "#22d3ee",
-    github: "https://github.com/rishi-codes24",
-    live: "#",
-    tag: "API",
-  },
-  {
-    id: 3,
-    title: "YouTube Toolkit",
-    desc: "A utility web app for creators — generates video titles, descriptions, and hashtag ideas using AI prompts. Built to scratch my own itch as a part-time content creator.",
-    tech: ["HTML", "CSS", "JavaScript", "AI API"],
-    gradient: "from-rose-500/20 via-pink-500/10 to-transparent",
-    accent: "#fb7185",
-    github: "https://github.com/rishi-codes24",
-    live: "#",
-    tag: "Creator",
-  },
-  {
-    id: 4,
-    title: "Landing Page Clone",
-    desc: "Pixel-perfect recreation of a premium SaaS landing page. Focused on layout precision, hover animations, and breakpoints — a deliberate exercise in sharpening CSS skills.",
-    tech: ["HTML", "Tailwind CSS", "JavaScript"],
-    gradient: "from-amber-500/20 via-orange-500/10 to-transparent",
-    accent: "#fbbf24",
-    github: "https://github.com/rishi-codes24",
-    live: "#",
-    tag: "CSS",
-  },
-];
+;
 
 const JOURNEY = [
   {
-    phase: "The Spark",
-    period: "Early 2024",
-    title: "Discovered Web Dev",
-    desc: "Stumbled into HTML and CSS on YouTube at 2am. Built my first webpage — an ugly but magical blue box on a white screen. Couldn't stop thinking about it.",
+    phase: "Foundations",
+    period: "BCA • 2025",
+    title: "Started Computer Applications",
+    desc: "Began my BCA and built foundations in programming, problem solving, and web technologies.",
     icon: "✦",
     accent: "#a78bfa",
   },
   {
-    phase: "The Grind",
-    period: "Mid 2024",
-    title: "JavaScript & First Projects",
-    desc: "Survived JavaScript fundamentals, DOM manipulation, and my first API call. Shipped the Weather App and felt like a real developer for about 5 minutes.",
+    phase: "Project Building",
+    period: "2026",
+    title: "Expanded into Web & App Development",
+    desc: "Practised JavaScript, React, Flutter, Python, and Java while building a portfolio and exploring useful app ideas.",
     icon: "◈",
     accent: "#22d3ee",
   },
   {
-    phase: "Level Up",
-    period: "Late 2024",
-    title: "Joined IITM & Learned React",
-    desc: "Started 1st year at IITM College of Engineering. Picked up React, Tailwind, and Vite. Started thinking in components. Everything clicked at once.",
-    icon: "◎",
+    phase: "Currently Learning",
+    period: "Now",
+    title: "Growing My Backend Skills",
+    desc: "Exploring Node.js, NestJS, Prisma, and PostgreSQL while improving how I build and document projects.",
+    icon: "→",
     accent: "#34d399",
   },
-  {
-    phase: "Now →",
-    period: "2025",
-    title: "Building & Creating",
-    desc: "Shipping projects, exploring UI/UX and motion design, making content about my learning journey, and looking for opportunities to collaborate. Just getting started.",
-    icon: "→",
-    accent: "#fbbf24",
-  },
-];
+;
 
 // ─── ANIMATION VARIANTS ──────────────────────────────────────────────────────
 
