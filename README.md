@@ -2,7 +2,7 @@
 
 A personal portfolio built with React and Vite to present my frontend work, skills, and learning journey.
 
-**Live site:** [portfolio-mu-ecru-xfio60hqwt.vercel.app](https://portfolio-mu-ecru-xfio60hqwt.vercel.app)
+**Live site:** [portfolio-mu-ecru-xfio60hqwt.vercel.app](https://rishi-codes24.github.io/portfolio/)
 
 ## What it includes
 
@@ -52,5 +52,5 @@ index.html      # HTML document and metadata
 **Rishi Kashyap** — BCA student building web and app projects.
 
 - GitHub: [@rishi-codes24](https://github.com/rishi-codes24)
-- Portfolio: [Live site](https://portfolio-mu-ecru-xfio60hqwt.vercel.app)
+- Portfolio: [Live site](https://rishi-codes24.github.io/portfolio/)
 - LinkedIn: [Rishi Kashyap](https://www.linkedin.com/in/rishi-kashyap-68617030a/)
