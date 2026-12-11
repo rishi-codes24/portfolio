@@ -1,46 +1,56 @@
-# Rishi Kashyap Portfolio
+# Rishi Kashyap — Portfolio
 
-Modern animated personal portfolio built using React, Vite, Tailwind CSS, and Framer Motion.
+A personal portfolio built with React and Vite to present my frontend work, skills, and learning journey.
 
-## About
+**Live site:** [portfolio-mu-ecru-xfio60hqwt.vercel.app](https://portfolio-mu-ecru-xfio60hqwt.vercel.app)
 
-This portfolio showcases my learning journey in frontend development, UI/UX design, creative web experiences, and video editing.
+## What it includes
 
-Currently exploring:
+- Responsive sections for About, Skills, Projects, Journey, and Contact
+- Animated transitions and scroll effects with Framer Motion
+- Tailwind CSS styling with a dark visual theme
+- Lucide icons
 
-* React
-* Tailwind CSS
-* JavaScript
-* Framer Motion
-* UI Design
-* Modern Web Development
+## Tech stack
 
-## Tech Stack
+- React 18
+- JavaScript
+- Vite
+- Tailwind CSS
+- Framer Motion
 
-* React
-* Vite
-* Tailwind CSS
-* Framer Motion
+## Run locally
 
-## Features
+You’ll need Node.js and npm.
 
-* Responsive Design
-* Smooth Animations
-* Glassmorphism UI
-* Interactive Sections
-* Modern Dark Theme
-* Mobile Friendly
+```bash
+git clone https://github.com/rishi-codes24/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
 
-## Live Website
+To create a production build:
 
-(Add your Vercel link here)
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+
+```
+src/
+  App.jsx       # Portfolio sections and interactions
+  index.css     # Global styles
+  main.jsx      # React entry point
+index.html      # HTML document and metadata
+```
 
 ## Author
 
-Rishi Kashyap
+**Rishi Kashyap** — BCA student building web and app projects.
 
-GitHub:
-https://github.com/rishi-codes24
-
-LinkedIn:
-https://www.linkedin.com/in/rishi-kashyap-68617030a/
+- GitHub: [@rishi-codes24](https://github.com/rishi-codes24)
+- Portfolio: [Live site](https://portfolio-mu-ecru-xfio60hqwt.vercel.app)
+- LinkedIn: [Rishi Kashyap](https://www.linkedin.com/in/rishi-kashyap-68617030a/)
